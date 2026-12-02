@@ -1,1 +1,52 @@
-{}
+{
+  "site": {
+    "name": "أكاديمية IWIN",
+    "tagline": "فنون قتالية ولياقة بدنية ومغامرات في الطبيعة وبرامج مهارات حياتية للأطفال والشباب والكبار."
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "activities": "الأنشطة",
+    "about": "من نحن",
+    "contact": "اتصل بنا",
+    "menu": "القائمة",
+    "close": "إغلاق القائمة",
+    "main": "التنقل الرئيسي",
+    "programs": "البرامج",
+    "skip": "انتقل إلى المحتوى",
+    "language": "اللغة",
+    "overview": "نظرة عامة"
+  },
+  "footer": {
+    "contact": "تواصل معنا",
+    "follow": "تابعونا",
+    "links": "روابط سريعة",
+    "rights": "جميع الحقوق محفوظة."
+  },
+  "categories": {
+    "martial-arts": { "title": "الفنون القتالية والدفاع عن النفس", "activities": {
+      "karate": { "title": "الكاراتيه" },
+      "kickboxing": { "title": "الكيك بوكسينغ" },
+      "wrestling": { "title": "المصارعة" },
+      "mma": { "title": "الفنون القتالية المختلطة (MMA)" },
+      "self-defense": { "title": "الدفاع عن النفس" } } },
+    "fitness": { "title": "اللياقة البدنية والأداء الرياضي", "activities": {
+      "kids-youth": { "title": "لياقة الأطفال والشباب" },
+      "adults": { "title": "لياقة الكبار" },
+      "girls-women": { "title": "لياقة الفتيات والنساء" },
+      "triathlon": { "title": "تطوير الترايثلون" },
+      "sport-specific": { "title": "اللياقة الخاصة بكل رياضة" } } },
+    "after-school": { "title": "برامج ما بعد المدرسة والتعليم المنزلي", "activities": {
+      "martial-arts": { "title": "الفنون القتالية والدفاع عن النفس" },
+      "fitness": { "title": "برامج اللياقة البدنية" },
+      "brain-games": { "title": "ألعاب الذكاء والمهارات الذهنية" } } },
+    "outdoor": { "title": "مهارات الطبيعة والمغامرة", "activities": {
+      "camping": { "title": "التخييم" },
+      "fishing": { "title": "صيد السمك" },
+      "hiking": { "title": "المشي في الطبيعة" } } },
+    "workshops": { "title": "ورش العمل والتجارب", "activities": {
+      "public-speaking": { "title": "الخطابة والتواصل" },
+      "arts-crafts": { "title": "الفنون والرسم والأشغال اليدوية" },
+      "teamwork-leadership": { "title": "العمل الجماعي والقيادة" },
+      "problem-solving": { "title": "ألعاب الذكاء وحل المشكلات" } } }
+  }
+}

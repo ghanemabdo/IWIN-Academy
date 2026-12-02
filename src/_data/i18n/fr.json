@@ -1,1 +1,52 @@
-{}
+{
+  "site": {
+    "name": "IWIN Academy",
+    "tagline": "Arts martiaux, fitness, aventures en plein air et programmes de compétences de vie pour enfants, jeunes et adultes."
+  },
+  "nav": {
+    "home": "Accueil",
+    "activities": "Activités",
+    "about": "À propos",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Fermer le menu",
+    "main": "Navigation principale",
+    "programs": "Programmes",
+    "skip": "Aller au contenu",
+    "language": "Langue",
+    "overview": "Présentation"
+  },
+  "footer": {
+    "contact": "Contact",
+    "follow": "Suivez-nous",
+    "links": "Liens rapides",
+    "rights": "Tous droits réservés."
+  },
+  "categories": {
+    "martial-arts": { "title": "Arts martiaux et autodéfense", "activities": {
+      "karate": { "title": "Karaté" },
+      "kickboxing": { "title": "Kickboxing" },
+      "wrestling": { "title": "Lutte" },
+      "mma": { "title": "Arts martiaux mixtes (MMA)" },
+      "self-defense": { "title": "Autodéfense" } } },
+    "fitness": { "title": "Forme physique et performance sportive", "activities": {
+      "kids-youth": { "title": "Fitness enfants et jeunes" },
+      "adults": { "title": "Fitness adultes" },
+      "girls-women": { "title": "Fitness filles et femmes" },
+      "triathlon": { "title": "Développement en triathlon" },
+      "sport-specific": { "title": "Préparation physique spécifique" } } },
+    "after-school": { "title": "Programmes périscolaires et école à la maison", "activities": {
+      "martial-arts": { "title": "Arts martiaux et autodéfense" },
+      "fitness": { "title": "Programmes de fitness" },
+      "brain-games": { "title": "Jeux de réflexion et habiletés mentales" } } },
+    "outdoor": { "title": "Plein air et aventure", "activities": {
+      "camping": { "title": "Camping" },
+      "fishing": { "title": "Pêche" },
+      "hiking": { "title": "Randonnée" } } },
+    "workshops": { "title": "Ateliers et expériences", "activities": {
+      "public-speaking": { "title": "Prise de parole et communication" },
+      "arts-crafts": { "title": "Arts, dessin et bricolage" },
+      "teamwork-leadership": { "title": "Travail d’équipe et leadership" },
+      "problem-solving": { "title": "Jeux de réflexion et résolution de problèmes" } } }
+  }
+}

@@ -1,0 +1,27 @@
+{%- set here = page.url | unlang -%}
+<header class="site-header">
+  <div class="site-header__inner">
+    <button class="menu-toggle" type="button" aria-controls="sidenav" aria-expanded="false">
+      <span class="menu-toggle__bars" aria-hidden="true"></span>
+      <span class="visually-hidden">{{ "nav.menu" | t }}</span>
+    </button>
+    <a class="brand" href="/{{ lang }}/">
+      <img src="/img/logo.svg" alt="{{ 'site.name' | t }}" width="200" height="49">
+    </a>
+    <nav class="main-nav" aria-label="{{ 'nav.main' | t }}">
+      <ul>
+        {%- for item in [["/", "home"], ["/activities/", "activities"], ["/about/", "about"], ["/contact/", "contact"]] %}
+        {%- set active = (here == item[0]) or (item[0] != "/" and here.startsWith(item[0])) %}
+        <li><a href="/{{ lang }}{{ item[0] }}"{% if active %} aria-current="page"{% endif %}>{{ "nav" | t(item[1]) }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+    <nav class="lang-switch" aria-label="{{ 'nav.language' | t }}">
+      <ul>
+        {%- for l in site.languages %}
+        <li><a href="/{{ l.lang }}{{ here }}" hreflang="{{ l.lang }}" lang="{{ l.lang }}"{% if l.lang == lang %} aria-current="true"{% endif %}>{{ l.name }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>

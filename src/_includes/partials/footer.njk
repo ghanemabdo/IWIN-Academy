@@ -1,0 +1,32 @@
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <div>
+      <img src="/img/logo.svg" alt="{{ 'site.name' | t }}" width="180" height="44">
+      <p class="site-footer__tagline">{{ "site.tagline" | t }}</p>
+    </div>
+    <div>
+      <h2>{{ "footer.contact" | t }}</h2>
+      <ul>
+        <li><a href="tel:{{ site.contact.phone | replace(' ', '') | replace('(', '') | replace(')', '') | replace('-', '') }}"><bdo dir="ltr">{{ site.contact.phone }}</bdo></a></li>
+        <li><a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></li>
+        <li><a href="/{{ lang }}/contact/">{{ "nav.contact" | t }}</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>{{ "footer.links" | t }}</h2>
+      <ul>
+        <li><a href="/{{ lang }}/activities/">{{ "nav.activities" | t }}</a></li>
+        <li><a href="/{{ lang }}/about/">{{ "nav.about" | t }}</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>{{ "footer.follow" | t }}</h2>
+      <ul class="social">
+        {%- for s in site.social %}
+        <li><a href="{{ s.url }}" rel="noopener" target="_blank" aria-label="{{ s.name }}">{% include "partials/icon-" + s.icon + ".svg" %}</a></li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </div>
+  <p class="site-footer__copy">© {{ year }} {{ "site.name" | t }}. {{ "footer.rights" | t }}</p>
+</footer>

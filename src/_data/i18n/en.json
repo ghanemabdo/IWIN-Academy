@@ -1,1 +1,52 @@
-{}
+{
+  "site": {
+    "name": "IWIN Academy",
+    "tagline": "Martial arts, fitness, outdoor adventure and life-skills programs for kids, youth and adults."
+  },
+  "nav": {
+    "home": "Home",
+    "activities": "Activities",
+    "about": "About Us",
+    "contact": "Contact Us",
+    "menu": "Menu",
+    "close": "Close menu",
+    "main": "Main navigation",
+    "programs": "Programs",
+    "skip": "Skip to content",
+    "language": "Language",
+    "overview": "Overview"
+  },
+  "footer": {
+    "contact": "Contact",
+    "follow": "Follow us",
+    "links": "Quick links",
+    "rights": "All rights reserved."
+  },
+  "categories": {
+    "martial-arts": { "title": "Martial Arts & Self-Defense", "activities": {
+      "karate": { "title": "Karate" },
+      "kickboxing": { "title": "Kickboxing" },
+      "wrestling": { "title": "Wrestling" },
+      "mma": { "title": "Mixed Martial Arts (MMA)" },
+      "self-defense": { "title": "Self-Defense" } } },
+    "fitness": { "title": "Fitness & Athletic Performance", "activities": {
+      "kids-youth": { "title": "Kids & Youth Fitness" },
+      "adults": { "title": "Adult Fitness" },
+      "girls-women": { "title": "Girls & Women’s Fitness" },
+      "triathlon": { "title": "Triathlon Development" },
+      "sport-specific": { "title": "Sport-Specific Fitness" } } },
+    "after-school": { "title": "After-School & Homeschool Programs", "activities": {
+      "martial-arts": { "title": "Martial Arts & Self-Defense" },
+      "fitness": { "title": "Fitness Programs" },
+      "brain-games": { "title": "Brain Games & Mental Skills" } } },
+    "outdoor": { "title": "Outdoor Skills & Adventure", "activities": {
+      "camping": { "title": "Camping" },
+      "fishing": { "title": "Fishing" },
+      "hiking": { "title": "Hiking" } } },
+    "workshops": { "title": "Workshops & Experiences", "activities": {
+      "public-speaking": { "title": "Public Speaking & Communication" },
+      "arts-crafts": { "title": "Arts, Drawing & Crafts" },
+      "teamwork-leadership": { "title": "Teamwork & Leadership" },
+      "problem-solving": { "title": "Brain Games & Problem-Solving" } } }
+  }
+}

@@ -1,4 +1,6 @@
 ---
-permalink: /index.html
+pagination: { data: site.languages }
+permalink: "/{{ p.lang }}/"
 ---
-<!doctype html><html lang="en"><meta charset="utf-8"><title>IWIN Academy</title><h1>IWIN Academy</h1></html>
+<h1>{{ "site.name" | t }}</h1>
+<p>{{ "site.tagline" | t }}</p>

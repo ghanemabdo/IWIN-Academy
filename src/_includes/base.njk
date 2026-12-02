@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="{{ lang }}" dir="{{ dir }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title %}{{ title }} · {% endif %}{{ "site.name" | t }}</title>
+  <meta name="description" content="{{ description or ('site.tagline' | t) }}">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  {%- for l in site.languages %}
+  <link rel="alternate" hreflang="{{ l.lang }}" href="{{ site.url }}/{{ l.lang }}{{ page.url | unlang }}">
+  {%- endfor %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Inter:wght@400;600;800&family=Poppins:wght@600;800&display=swap">
+  <link rel="stylesheet" href="/css/theme.css">
+  <link rel="stylesheet" href="/css/main.css">
+  <script src="/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">{{ "nav.skip" | t }}</a>
+  {% include "partials/header.njk" %}
+  <div class="shell">
+    {% include "partials/sidenav.njk" %}
+    <main id="main" tabindex="-1">
+      {{ content | safe }}
+    </main>
+  </div>
+  {% include "partials/footer.njk" %}
+</body>
+</html>

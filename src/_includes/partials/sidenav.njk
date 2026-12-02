@@ -1,0 +1,29 @@
+<nav id="sidenav" class="sidenav" aria-label="{{ 'nav.programs' | t }}">
+  <div class="sidenav__head">
+    <h2 class="sidenav__title">{{ "nav.programs" | t }}</h2>
+    <button class="sidenav__close" type="button" aria-label="{{ 'nav.close' | t }}">×</button>
+  </div>
+  <ul class="sidenav__main">
+    {%- for item in [["/", "home"], ["/activities/", "activities"], ["/about/", "about"], ["/contact/", "contact"]] %}
+    <li><a href="/{{ lang }}{{ item[0] }}">{{ "nav" | t(item[1]) }}</a></li>
+    {%- endfor %}
+  </ul>
+  <ul class="sidenav__list">
+    {%- for c in activities %}
+    {%- set catUrl = "/" + lang + "/activities/" + c.slug + "/" %}
+    <li style="--cat: var(--cat-{{ c.slug }})">
+      <details{% if page.url.startsWith(catUrl) %} open{% endif %}>
+        <summary>{{ "categories" | t(c.slug, "title") }}</summary>
+        <ul>
+          <li><a href="{{ catUrl }}"{% if page.url == catUrl %} aria-current="page"{% endif %}>{{ "nav.overview" | t }}</a></li>
+          {%- for a in c.activities %}
+          {%- set actUrl = catUrl + a.slug + "/" %}
+          <li><a href="{{ actUrl }}"{% if page.url == actUrl %} aria-current="page"{% endif %}>{{ "categories" | t(c.slug, "activities", a.slug, "title") }}</a></li>
+          {%- endfor %}
+        </ul>
+      </details>
+    </li>
+    {%- endfor %}
+  </ul>
+</nav>
+<div class="sidenav-backdrop" hidden></div>

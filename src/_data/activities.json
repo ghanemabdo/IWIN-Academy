@@ -1,0 +1,17 @@
+[
+  { "slug": "martial-arts", "activities": [
+    { "slug": "karate" }, { "slug": "kickboxing" }, { "slug": "wrestling" }, { "slug": "mma" }, { "slug": "self-defense" }
+  ]},
+  { "slug": "fitness", "activities": [
+    { "slug": "kids-youth" }, { "slug": "adults" }, { "slug": "girls-women" }, { "slug": "triathlon" }, { "slug": "sport-specific" }
+  ]},
+  { "slug": "after-school", "activities": [
+    { "slug": "martial-arts" }, { "slug": "fitness" }, { "slug": "brain-games" }
+  ]},
+  { "slug": "outdoor", "activities": [
+    { "slug": "camping" }, { "slug": "fishing" }, { "slug": "hiking" }
+  ]},
+  { "slug": "workshops", "activities": [
+    { "slug": "public-speaking" }, { "slug": "arts-crafts" }, { "slug": "teamwork-leadership" }, { "slug": "problem-solving" }
+  ]}
+]
