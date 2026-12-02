@@ -23,30 +23,161 @@
     "rights": "All rights reserved."
   },
   "categories": {
-    "martial-arts": { "title": "Martial Arts & Self-Defense", "activities": {
-      "karate": { "title": "Karate" },
-      "kickboxing": { "title": "Kickboxing" },
-      "wrestling": { "title": "Wrestling" },
-      "mma": { "title": "Mixed Martial Arts (MMA)" },
-      "self-defense": { "title": "Self-Defense" } } },
-    "fitness": { "title": "Fitness & Athletic Performance", "activities": {
-      "kids-youth": { "title": "Kids & Youth Fitness" },
-      "adults": { "title": "Adult Fitness" },
-      "girls-women": { "title": "Girls & Women’s Fitness" },
-      "triathlon": { "title": "Triathlon Development" },
-      "sport-specific": { "title": "Sport-Specific Fitness" } } },
-    "after-school": { "title": "After-School & Homeschool Programs", "activities": {
-      "martial-arts": { "title": "Martial Arts & Self-Defense" },
-      "fitness": { "title": "Fitness Programs" },
-      "brain-games": { "title": "Brain Games & Mental Skills" } } },
-    "outdoor": { "title": "Outdoor Skills & Adventure", "activities": {
-      "camping": { "title": "Camping" },
-      "fishing": { "title": "Fishing" },
-      "hiking": { "title": "Hiking" } } },
-    "workshops": { "title": "Workshops & Experiences", "activities": {
-      "public-speaking": { "title": "Public Speaking & Communication" },
-      "arts-crafts": { "title": "Arts, Drawing & Crafts" },
-      "teamwork-leadership": { "title": "Teamwork & Leadership" },
-      "problem-solving": { "title": "Brain Games & Problem-Solving" } } }
+    "martial-arts": {
+      "title": "Martial Arts & Self-Defense",
+      "activities": {
+        "karate": {
+          "title": "Karate"
+        },
+        "kickboxing": {
+          "title": "Kickboxing"
+        },
+        "wrestling": {
+          "title": "Wrestling"
+        },
+        "mma": {
+          "title": "Mixed Martial Arts (MMA)"
+        },
+        "self-defense": {
+          "title": "Self-Defense"
+        }
+      },
+      "short": "Karate, kickboxing, wrestling, MMA and practical self-defense for all ages and levels."
+    },
+    "fitness": {
+      "title": "Fitness & Athletic Performance",
+      "activities": {
+        "kids-youth": {
+          "title": "Kids & Youth Fitness"
+        },
+        "adults": {
+          "title": "Adult Fitness"
+        },
+        "girls-women": {
+          "title": "Girls & Women’s Fitness"
+        },
+        "triathlon": {
+          "title": "Triathlon Development"
+        },
+        "sport-specific": {
+          "title": "Sport-Specific Fitness"
+        }
+      },
+      "short": "Strength, conditioning and athletic performance programs for kids, adults, women and athletes."
+    },
+    "after-school": {
+      "title": "After-School & Homeschool Programs",
+      "activities": {
+        "martial-arts": {
+          "title": "Martial Arts & Self-Defense"
+        },
+        "fitness": {
+          "title": "Fitness Programs"
+        },
+        "brain-games": {
+          "title": "Brain Games & Mental Skills"
+        }
+      },
+      "short": "Structured, active after-school and homeschool sessions that build body and mind."
+    },
+    "outdoor": {
+      "title": "Outdoor Skills & Adventure",
+      "activities": {
+        "camping": {
+          "title": "Camping"
+        },
+        "fishing": {
+          "title": "Fishing"
+        },
+        "hiking": {
+          "title": "Hiking"
+        }
+      },
+      "short": "Camping, fishing and hiking trips that teach real outdoor skills and self-reliance."
+    },
+    "workshops": {
+      "title": "Workshops & Experiences",
+      "activities": {
+        "public-speaking": {
+          "title": "Public Speaking & Communication"
+        },
+        "arts-crafts": {
+          "title": "Arts, Drawing & Crafts"
+        },
+        "teamwork-leadership": {
+          "title": "Teamwork & Leadership"
+        },
+        "problem-solving": {
+          "title": "Brain Games & Problem-Solving"
+        }
+      },
+      "short": "Hands-on workshops in public speaking, arts, leadership and problem-solving."
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Train the body. Sharpen the mind. Build character.",
+      "text": "IWIN Academy offers martial arts, fitness, outdoor adventures and life-skills workshops for kids, youth and adults, led by certified coaches in a safe and supportive community.",
+      "cta": "Explore activities",
+      "cta2": "Contact us"
+    },
+    "video": {
+      "title": "See IWIN in action",
+      "placeholder": "Our promo video is coming soon."
+    },
+    "about": {
+      "title": "What we do",
+      "text": "We help every member grow stronger, more confident and more capable. Our programs combine physical training, mental skills and real-world experiences, so learning continues well beyond the mat, the track or the trail."
+    },
+    "circles": {
+      "title": "Our programs",
+      "hint": "Hover over a circle to learn more, then click to explore."
+    }
+  },
+  "about": {
+    "intro": "IWIN Academy is a community academy dedicated to helping children, youth and adults reach their full potential.",
+    "who": {
+      "title": "Who we are",
+      "text": "We are a team of certified coaches, educators and outdoor guides who share a passion for movement, learning and character development. We welcome members of every age, background and ability."
+    },
+    "vision": {
+      "title": "Our vision",
+      "text": "A community where every person has the strength, confidence and skills to win, in sport and in life."
+    },
+    "mission": {
+      "title": "Our mission",
+      "text": "To deliver safe, high-quality programs in martial arts, fitness, outdoor education and life skills that develop healthy bodies, sharp minds and strong values."
+    },
+    "story": {
+      "title": "Our story",
+      "text": "IWIN Academy started with a simple idea: training the body and training the mind belong together. What began as a small martial arts class has grown into a full academy offering fitness, after-school, outdoor and workshop programs, while keeping the close-knit, family spirit we started with."
+    }
+  },
+  "contact": {
+    "intro": "Have a question or want to visit? Call us, email us, or send a message with the form below and we will get back to you shortly.",
+    "phone": "Phone",
+    "email": "Email",
+    "form": "Send us a message"
+  },
+  "form": {
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "message": "Message",
+    "notes": "Notes (participant age, questions…)",
+    "honeypot": "Leave this field empty",
+    "submitContact": "Send message",
+    "submitSignup": "Sign up",
+    "required": "required"
+  },
+  "thanks": {
+    "title": "Thank you!",
+    "text": "We have received your submission and will get back to you soon.",
+    "back": "Back to home"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "text": "We could not send your form. Please check the fields and try again, or contact us directly by phone or email.",
+    "back": "Go back"
   }
 }

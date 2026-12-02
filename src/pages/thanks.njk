@@ -1,0 +1,11 @@
+---
+pagination: { data: site.languages }
+permalink: "/{{ p.lang }}/thanks/"
+titleKey: thanks.title
+eleventyExcludeFromCollections: true
+---
+<div class="result result--thanks">
+  <h1>{{ "thanks.title" | t }}</h1>
+  <p>{{ "thanks.text" | t }}</p>
+  <a class="btn" href="/{{ lang }}/">{{ "thanks.back" | t }}</a>
+</div>

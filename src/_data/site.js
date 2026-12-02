@@ -15,6 +15,8 @@ export default {
     { name: "YouTube", url: "https://youtube.com/", icon: "youtube" },
     { name: "WhatsApp", url: "https://wa.me/10000000000", icon: "whatsapp" },
   ],
+  // Home page promo video: path under src/img (e.g. "/img/promo.mp4") or "" to show the placeholder.
+  promoVideo: "",
   // Cloudflare Turnstile site key (public). This is Cloudflare's always-pass TEST key — replace for production.
   turnstileSiteKey: "1x00000000000000000000AA",
 };

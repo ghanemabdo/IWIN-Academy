@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if title %}{{ title }} · {% endif %}{{ "site.name" | t }}</title>
+  <title>{% if titleKey %}{{ titleKey | t }} · {% endif %}{{ "site.name" | t }}</title>
   <meta name="description" content="{{ description or ('site.tagline' | t) }}">
   <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
   {%- for l in site.languages %}

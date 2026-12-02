@@ -1,0 +1,30 @@
+{#- Shared contact / signup form. Set `formType` ("contact" | "signup") and, for signups, `activityName` before including. -#}
+<form class="form" action="/api/submit" method="post">
+  <input type="hidden" name="form_type" value="{{ formType }}">
+  <input type="hidden" name="lang" value="{{ lang }}">
+  {%- if activityName %}<input type="hidden" name="activity" value="{{ activityName }}">{% endif %}
+  <div class="form__hp" aria-hidden="true">
+    <label>{{ "form.honeypot" | t }} <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+  </div>
+  <label><span>{{ "form.name" | t }} <abbr title="{{ 'form.required' | t }}">*</abbr></span>
+    <input type="text" name="name" required maxlength="100" autocomplete="name">
+  </label>
+  <label><span>{{ "form.email" | t }} <abbr title="{{ 'form.required' | t }}">*</abbr></span>
+    <input type="email" name="email" required maxlength="200" autocomplete="email" dir="ltr">
+  </label>
+  <label><span>{{ "form.phone" | t }}</span>
+    <input type="tel" name="phone" maxlength="40" autocomplete="tel" dir="ltr">
+  </label>
+  {%- if formType == "signup" %}
+  <label><span>{{ "form.notes" | t }}</span>
+    <textarea name="message" rows="4" maxlength="2000"></textarea>
+  </label>
+  {%- else %}
+  <label><span>{{ "form.message" | t }} <abbr title="{{ 'form.required' | t }}">*</abbr></span>
+    <textarea name="message" rows="6" required maxlength="2000"></textarea>
+  </label>
+  {%- endif %}
+  <div class="cf-turnstile" data-sitekey="{{ site.turnstileSiteKey }}" data-language="{{ lang }}"></div>
+  <button class="btn" type="submit">{{ ("form.submitSignup" if formType == "signup" else "form.submitContact") | t }}</button>
+</form>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>

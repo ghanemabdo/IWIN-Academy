@@ -2,5 +2,49 @@
 pagination: { data: site.languages }
 permalink: "/{{ p.lang }}/"
 ---
-<h1>{{ "site.name" | t }}</h1>
-<p>{{ "site.tagline" | t }}</p>
+<section class="hero">
+  <div class="hero__content">
+    <h1>{{ "home.hero.title" | t }}</h1>
+    <p>{{ "home.hero.text" | t }}</p>
+    <div class="hero__actions">
+      <a class="btn" href="/{{ lang }}/activities/">{{ "home.hero.cta" | t }}</a>
+      <a class="btn btn--ghost" href="/{{ lang }}/contact/">{{ "home.hero.cta2" | t }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="section circles-section">
+  <h2>{{ "home.circles.title" | t }}</h2>
+  <p class="muted circles-hint">{{ "home.circles.hint" | t }}</p>
+  <ul class="circles">
+    {%- for c in activities %}
+    <li class="circle" style="--cat: var(--cat-{{ c.slug }}); --i: {{ loop.index0 }}">
+      <a href="/{{ lang }}/activities/{{ c.slug }}/">
+        <span class="circle__title">{{ "categories" | t(c.slug, "title") }}</span>
+        <span class="circle__desc">{{ "categories" | t(c.slug, "short") }}</span>
+      </a>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="section split">
+  <div>
+    <h2>{{ "home.about.title" | t }}</h2>
+    <p>{{ "home.about.text" | t }}</p>
+    <a href="/{{ lang }}/about/">{{ "nav.about" | t }} →</a>
+  </div>
+  <div>
+    <h2 class="visually-hidden">{{ "home.video.title" | t }}</h2>
+    {%- if site.promoVideo %}
+    <video class="video" controls preload="metadata" poster="/img/banner.svg">
+      <source src="{{ site.promoVideo }}" type="video/mp4">
+    </video>
+    {%- else %}
+    <div class="video video--placeholder" role="img" aria-label="{{ 'home.video.placeholder' | t }}">
+      <span class="video__play" aria-hidden="true">▶</span>
+      <p>{{ "home.video.placeholder" | t }}</p>
+    </div>
+    {%- endif %}
+  </div>
+</section>

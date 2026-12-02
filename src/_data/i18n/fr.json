@@ -23,30 +23,161 @@
     "rights": "Tous droits réservés."
   },
   "categories": {
-    "martial-arts": { "title": "Arts martiaux et autodéfense", "activities": {
-      "karate": { "title": "Karaté" },
-      "kickboxing": { "title": "Kickboxing" },
-      "wrestling": { "title": "Lutte" },
-      "mma": { "title": "Arts martiaux mixtes (MMA)" },
-      "self-defense": { "title": "Autodéfense" } } },
-    "fitness": { "title": "Forme physique et performance sportive", "activities": {
-      "kids-youth": { "title": "Fitness enfants et jeunes" },
-      "adults": { "title": "Fitness adultes" },
-      "girls-women": { "title": "Fitness filles et femmes" },
-      "triathlon": { "title": "Développement en triathlon" },
-      "sport-specific": { "title": "Préparation physique spécifique" } } },
-    "after-school": { "title": "Programmes périscolaires et école à la maison", "activities": {
-      "martial-arts": { "title": "Arts martiaux et autodéfense" },
-      "fitness": { "title": "Programmes de fitness" },
-      "brain-games": { "title": "Jeux de réflexion et habiletés mentales" } } },
-    "outdoor": { "title": "Plein air et aventure", "activities": {
-      "camping": { "title": "Camping" },
-      "fishing": { "title": "Pêche" },
-      "hiking": { "title": "Randonnée" } } },
-    "workshops": { "title": "Ateliers et expériences", "activities": {
-      "public-speaking": { "title": "Prise de parole et communication" },
-      "arts-crafts": { "title": "Arts, dessin et bricolage" },
-      "teamwork-leadership": { "title": "Travail d’équipe et leadership" },
-      "problem-solving": { "title": "Jeux de réflexion et résolution de problèmes" } } }
+    "martial-arts": {
+      "title": "Arts martiaux et autodéfense",
+      "activities": {
+        "karate": {
+          "title": "Karaté"
+        },
+        "kickboxing": {
+          "title": "Kickboxing"
+        },
+        "wrestling": {
+          "title": "Lutte"
+        },
+        "mma": {
+          "title": "Arts martiaux mixtes (MMA)"
+        },
+        "self-defense": {
+          "title": "Autodéfense"
+        }
+      },
+      "short": "Karaté, kickboxing, lutte, MMA et autodéfense pratique pour tous les âges et tous les niveaux."
+    },
+    "fitness": {
+      "title": "Forme physique et performance sportive",
+      "activities": {
+        "kids-youth": {
+          "title": "Fitness enfants et jeunes"
+        },
+        "adults": {
+          "title": "Fitness adultes"
+        },
+        "girls-women": {
+          "title": "Fitness filles et femmes"
+        },
+        "triathlon": {
+          "title": "Développement en triathlon"
+        },
+        "sport-specific": {
+          "title": "Préparation physique spécifique"
+        }
+      },
+      "short": "Programmes de force, de conditionnement et de performance pour enfants, adultes, femmes et athlètes."
+    },
+    "after-school": {
+      "title": "Programmes périscolaires et école à la maison",
+      "activities": {
+        "martial-arts": {
+          "title": "Arts martiaux et autodéfense"
+        },
+        "fitness": {
+          "title": "Programmes de fitness"
+        },
+        "brain-games": {
+          "title": "Jeux de réflexion et habiletés mentales"
+        }
+      },
+      "short": "Des séances périscolaires et d’école à la maison structurées et actives qui développent le corps et l’esprit."
+    },
+    "outdoor": {
+      "title": "Plein air et aventure",
+      "activities": {
+        "camping": {
+          "title": "Camping"
+        },
+        "fishing": {
+          "title": "Pêche"
+        },
+        "hiking": {
+          "title": "Randonnée"
+        }
+      },
+      "short": "Sorties camping, pêche et randonnée pour apprendre de vraies compétences de plein air et l’autonomie."
+    },
+    "workshops": {
+      "title": "Ateliers et expériences",
+      "activities": {
+        "public-speaking": {
+          "title": "Prise de parole et communication"
+        },
+        "arts-crafts": {
+          "title": "Arts, dessin et bricolage"
+        },
+        "teamwork-leadership": {
+          "title": "Travail d’équipe et leadership"
+        },
+        "problem-solving": {
+          "title": "Jeux de réflexion et résolution de problèmes"
+        }
+      },
+      "short": "Ateliers pratiques de prise de parole, d’arts, de leadership et de résolution de problèmes."
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Entraîner le corps. Affûter l’esprit. Forger le caractère.",
+      "text": "IWIN Academy propose des arts martiaux, du fitness, des aventures en plein air et des ateliers de compétences de vie pour enfants, jeunes et adultes, encadrés par des entraîneurs certifiés dans une communauté sûre et bienveillante.",
+      "cta": "Découvrir les activités",
+      "cta2": "Nous contacter"
+    },
+    "video": {
+      "title": "IWIN en action",
+      "placeholder": "Notre vidéo de présentation arrive bientôt."
+    },
+    "about": {
+      "title": "Ce que nous faisons",
+      "text": "Nous aidons chaque membre à devenir plus fort, plus confiant et plus compétent. Nos programmes associent entraînement physique, compétences mentales et expériences concrètes, pour que l’apprentissage se poursuive bien au-delà du tatami, de la piste ou du sentier."
+    },
+    "circles": {
+      "title": "Nos programmes",
+      "hint": "Survolez un cercle pour en savoir plus, puis cliquez pour explorer."
+    }
+  },
+  "about": {
+    "intro": "IWIN Academy est une académie communautaire qui aide les enfants, les jeunes et les adultes à révéler tout leur potentiel.",
+    "who": {
+      "title": "Qui sommes-nous",
+      "text": "Nous sommes une équipe d’entraîneurs certifiés, d’éducateurs et de guides de plein air qui partagent la passion du mouvement, de l’apprentissage et du développement du caractère. Nous accueillons des membres de tous âges, de tous horizons et de tous niveaux."
+    },
+    "vision": {
+      "title": "Notre vision",
+      "text": "Une communauté où chacun possède la force, la confiance et les compétences pour gagner, dans le sport comme dans la vie."
+    },
+    "mission": {
+      "title": "Notre mission",
+      "text": "Offrir des programmes sûrs et de qualité en arts martiaux, fitness, éducation au plein air et compétences de vie, qui développent des corps sains, des esprits vifs et des valeurs solides."
+    },
+    "story": {
+      "title": "Notre histoire",
+      "text": "IWIN Academy est née d’une idée simple : entraîner le corps et entraîner l’esprit vont de pair. Ce qui a commencé comme un petit cours d’arts martiaux est devenu une académie complète proposant du fitness, des programmes périscolaires, du plein air et des ateliers, tout en gardant l’esprit familial et chaleureux de nos débuts."
+    }
+  },
+  "contact": {
+    "intro": "Une question ou envie de nous rendre visite ? Appelez-nous, écrivez-nous ou envoyez un message via le formulaire ci-dessous et nous vous répondrons rapidement.",
+    "phone": "Téléphone",
+    "email": "E-mail",
+    "form": "Envoyez-nous un message"
+  },
+  "form": {
+    "name": "Nom complet",
+    "email": "E-mail",
+    "phone": "Téléphone (facultatif)",
+    "message": "Message",
+    "notes": "Remarques (âge du participant, questions…)",
+    "honeypot": "Laissez ce champ vide",
+    "submitContact": "Envoyer le message",
+    "submitSignup": "S’inscrire",
+    "required": "obligatoire"
+  },
+  "thanks": {
+    "title": "Merci !",
+    "text": "Nous avons bien reçu votre envoi et nous vous répondrons bientôt.",
+    "back": "Retour à l’accueil"
+  },
+  "error": {
+    "title": "Un problème est survenu",
+    "text": "Votre formulaire n’a pas pu être envoyé. Vérifiez les champs et réessayez, ou contactez-nous directement par téléphone ou par e-mail.",
+    "back": "Retour"
   }
 }

@@ -1,0 +1,15 @@
+---
+pagination: { data: site.languages }
+permalink: "/{{ p.lang }}/about/"
+titleKey: nav.about
+---
+<h1>{{ "nav.about" | t }}</h1>
+<p class="lead">{{ "about.intro" | t }}</p>
+<div class="cards">
+  {%- for s in ["who", "vision", "mission", "story"] %}
+  <section class="card card--{{ s }}">
+    <h2>{{ "about" | t(s, "title") }}</h2>
+    <p>{{ "about" | t(s, "text") }}</p>
+  </section>
+  {%- endfor %}
+</div>

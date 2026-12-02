@@ -1,0 +1,18 @@
+---
+pagination: { data: site.languages }
+permalink: "/{{ p.lang }}/contact/"
+titleKey: nav.contact
+---
+<h1>{{ "nav.contact" | t }}</h1>
+<p class="lead">{{ "contact.intro" | t }}</p>
+<div class="split">
+  <ul class="contact-list">
+    <li><strong>{{ "contact.phone" | t }}</strong><a href="tel:{{ site.contact.phone | replace(' ', '') | replace('(', '') | replace(')', '') | replace('-', '') }}"><bdo dir="ltr">{{ site.contact.phone }}</bdo></a></li>
+    <li><strong>{{ "contact.email" | t }}</strong><a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></li>
+  </ul>
+  <section>
+    <h2>{{ "contact.form" | t }}</h2>
+    {% set formType = "contact" %}
+    {% include "partials/form.njk" %}
+  </section>
+</div>

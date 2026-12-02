@@ -1,0 +1,11 @@
+---
+pagination: { data: site.languages }
+permalink: "/{{ p.lang }}/error/"
+titleKey: error.title
+eleventyExcludeFromCollections: true
+---
+<div class="result result--error">
+  <h1>{{ "error.title" | t }}</h1>
+  <p>{{ "error.text" | t }}</p>
+  <a class="btn" href="/{{ lang }}/contact/">{{ "error.back" | t }}</a>
+</div>
