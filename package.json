@@ -1,0 +1,16 @@
+{
+  "name": "iwin-academy-website",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy",
+    "check": "node scripts/check-i18n.js"
+  },
+  "license": "ISC",
+  "description": "IWIN Academy trilingual static website",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  },
+  "private": true,
+  "type": "module"
+}
