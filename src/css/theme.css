@@ -6,7 +6,7 @@
   /* Brand */
   --color-primary: #16294D;        /* navy: header, footer, headings */
   --color-primary-contrast: #FFFFFF;
-  --color-accent: #C94A14;         /* buttons, links on light bg (4.7:1 vs white) */
+  --color-accent: #BF4511;         /* buttons, links (5.2:1 vs white, 4.8:1 vs surface) */
   --color-accent-contrast: #FFFFFF;
   --color-highlight: #F5A524;      /* gold: accents on dark bg (7:1 vs navy) */
 
