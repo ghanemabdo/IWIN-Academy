@@ -1,0 +1,70 @@
+We want to build a static website (can be extended in the future to be dynamic) that has the following pages:
+1. Home: Promo banner, video and brief description of what we do. It should be visually appealing. It contains overlapping circles with animation effects each represents a category of what we do (details follows), When a circle is hovered, it shows brief description of the activity. When clicked, it navigates to the corresponding activity page.
+2. Activities (details follows) - child pages one per activity, each activity has a carousel of photos, description, requirements, program, times, venue, signup form
+3. About Us (Who are we, Vision, Mission, Our Story)
+4. Contact Us (phone or email form)
+
+The website has a template
+* Top banner with title and the menu, 
+* Side menu
+* Body where the page content lives
+* Footer with contact us, copyright and social media links
+
+Other requirements:
+* The website should be available in three languages English, French and Arabic. Handle localization efficiently using text dictionaries with keys
+* It should be easy to update and control the entire website theme, font, colors ... etc.
+
+Project Milestones:
+1. Get the OpenSpec Specs, milestones and tasks ready
+2. Create and install the project folder and dependencies
+3. Create the images, theme and color palette
+4. Build the page template
+5. Home page, contact us & about us pages
+6. Activities main and child pages. Child page should have a templated that each activity dervies from.
+7. Test and Package for deployment
+
+Tech stack:
+* Use OpenSpec to build the project in milestones and iterations
+* What'd be the most suitable framework for such scope?
+* No DB or dynamic content for now
+* I've used 11ty before and it maybe suitable for this project
+* Should we also host it on render.com or cloudflare? how's the free tier?
+* How about the icon and banner? can you generate them?
+
+Content:
+IWIN Academy — Website Outline
+
+1.⁠ ⁠Martial Arts & Self-Defense
+
+•⁠  ⁠Karate
+•⁠  ⁠Kickboxing
+•⁠  ⁠Wrestling
+•⁠  ⁠Mixed Martial Arts (MMA)
+•⁠  ⁠Self-Defense
+
+2.⁠ ⁠Fitness & Athletic Performance
+
+•⁠  ⁠Kids & Youth Fitness
+•⁠  ⁠Adult Fitness
+•⁠  ⁠Girls & Women’s Fitness
+•⁠  ⁠Triathlon Development
+•⁠  ⁠Sport-Specific Fitness
+
+3.⁠ ⁠After-School & Homeschool Programs
+
+•⁠  ⁠Martial Arts & Self-Defense
+•⁠  ⁠Fitness Programs
+•⁠  ⁠Brain Games & Mental Skills
+
+4.⁠ ⁠Outdoor Skills & Adventure
+
+•⁠  ⁠Camping
+•⁠  ⁠Fishing
+•⁠  ⁠Hiking
+
+5.⁠ ⁠Workshops & Experiences
+
+•⁠  ⁠Public Speaking & Communication
+•⁠  ⁠Arts, Drawing & Crafts
+•⁠  ⁠Teamwork & Leadership
+•⁠  ⁠Brain Games & Problem-Solving
