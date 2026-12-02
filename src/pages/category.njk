@@ -1,0 +1,29 @@
+---
+pagination: { data: pages.categories }
+permalink: "/{{ p.lang }}/activities/{{ p.cat.slug }}/"
+eleventyComputed:
+  titleKey: "categories.{{ p.cat.slug }}.title"
+---
+{%- set c = p.cat -%}
+<nav class="breadcrumb" aria-label="{{ 'act.breadcrumb' | t }}">
+  <a href="/{{ lang }}/activities/">{{ "nav.activities" | t }}</a>
+</nav>
+<header class="page-head" style="--cat: var(--cat-{{ c.slug }})">
+  <h1>{{ "categories" | t(c.slug, "title") }}</h1>
+  <p class="lead">{{ "categories" | t(c.slug, "desc") }}</p>
+</header>
+<h2>{{ "act.programs" | t }}</h2>
+<ul class="act-cards">
+  {%- for a in c.activities %}
+  <li class="act-card" style="--cat: var(--cat-{{ c.slug }})">
+    <a href="/{{ lang }}/activities/{{ c.slug }}/{{ a.slug }}/">
+      <img src="{{ (a.images or site.placeholderImages)[0] }}" alt="" loading="lazy" width="1200" height="800">
+      <div class="act-card__body">
+        <h3>{{ "categories" | t(c.slug, "activities", a.slug, "title") }}</h3>
+        <p>{{ "categories" | t(c.slug, "activities", a.slug, "short") }}</p>
+        <span class="tile__more">{{ "act.explore" | t }} →</span>
+      </div>
+    </a>
+  </li>
+  {%- endfor %}
+</ul>

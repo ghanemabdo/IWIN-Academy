@@ -1,0 +1,12 @@
+{#- Expects `images` (array of URLs) and `title`. Scroll-snap track; buttons enhanced by main.js. -#}
+<section class="carousel" aria-roledescription="carousel" aria-label="{{ 'act.photos' | t }}: {{ title }}">
+  <div class="carousel__track" tabindex="0">
+    {%- for img in images %}
+    <figure class="carousel__slide" aria-roledescription="slide" aria-label="{{ loop.index }} / {{ images.length }}">
+      <img src="{{ img }}" alt="{{ title }}, {{ 'act.photo' | t }} {{ loop.index }}" width="1200" height="800"{% if not loop.first %} loading="lazy"{% endif %}>
+    </figure>
+    {%- endfor %}
+  </div>
+  <button class="carousel__btn carousel__btn--prev" type="button" aria-label="{{ 'act.prev' | t }}" hidden>‹</button>
+  <button class="carousel__btn carousel__btn--next" type="button" aria-label="{{ 'act.next' | t }}" hidden>›</button>
+</section>

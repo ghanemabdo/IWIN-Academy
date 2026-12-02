@@ -1,0 +1,49 @@
+---
+pagination: { data: pages.activities }
+permalink: "/{{ p.lang }}/activities/{{ p.cat.slug }}/{{ p.act.slug }}/"
+eleventyComputed:
+  titleKey: "categories.{{ p.cat.slug }}.activities.{{ p.act.slug }}.title"
+---
+{#- Shared template for every sub-activity. Text: categories.<cat>.activities.<act>.*; details fall back to categories.<cat>.details -#}
+{%- set c = p.cat.slug -%}
+{%- set a = p.act.slug -%}
+{%- set title = "categories" | t(c, "activities", a, "title") -%}
+{%- set details = "categories" | t(c, "activities", a, "details") -%}
+{%- if details is string %}{% set details = "categories" | t(c, "details") %}{% endif -%}
+<nav class="breadcrumb" aria-label="{{ 'act.breadcrumb' | t }}">
+  <a href="/{{ lang }}/activities/">{{ "nav.activities" | t }}</a>
+  <a href="/{{ lang }}/activities/{{ c }}/">{{ "categories" | t(c, "title") }}</a>
+</nav>
+<header class="page-head" style="--cat: var(--cat-{{ c }})">
+  <h1>{{ title }}</h1>
+  <p class="lead">{{ "categories" | t(c, "activities", a, "short") }}</p>
+</header>
+
+{% set images = p.act.images or site.placeholderImages %}
+{% include "partials/carousel.njk" %}
+
+<div class="act-layout">
+  <div class="act-info" style="--cat: var(--cat-{{ c }})">
+    <section>
+      <h2>{{ "act.about" | t }}</h2>
+      <p>{{ "categories" | t(c, "activities", a, "desc") }}</p>
+    </section>
+    {%- for key in ["requirements", "program", "times"] %}
+    <section>
+      <h2>{{ "act" | t(key) }}</h2>
+      <ul class="checklist">{% for item in details[key] %}<li>{{ item }}</li>{% endfor %}</ul>
+    </section>
+    {%- endfor %}
+    <section>
+      <h2>{{ "act.venue" | t }}</h2>
+      <p>{{ details.venue }}</p>
+    </section>
+  </div>
+  <aside class="signup" id="signup">
+    <h2>{{ "act.signup" | t }}: {{ title }}</h2>
+    <p class="muted">{{ "act.signupText" | t }}</p>
+    {% set formType = "signup" %}
+    {% set activityName = c + "/" + a %}
+    {% include "partials/form.njk" %}
+  </aside>
+</div>

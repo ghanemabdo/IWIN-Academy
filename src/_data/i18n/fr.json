@@ -27,91 +27,231 @@
       "title": "Arts martiaux et autodéfense",
       "activities": {
         "karate": {
-          "title": "Karaté"
+          "title": "Karaté",
+          "short": "Karaté traditionnel : technique, kata et discipline.",
+          "desc": "Apprenez les bases du karaté traditionnel : positions, frappes, blocages et kata. Les cours développent la concentration, le respect et la maîtrise de soi au fil des ceintures."
         },
         "kickboxing": {
-          "title": "Kickboxing"
+          "title": "Kickboxing",
+          "short": "Frappes dynamiques et conditionnement.",
+          "desc": "Associez coups de poing, coups de pied et jeu de jambes dans des séances dynamiques qui améliorent le cardio, la coordination et la puissance. Pour débutants comme confirmés."
         },
         "wrestling": {
-          "title": "Lutte"
+          "title": "Lutte",
+          "short": "Amenés au sol, contrôle et force.",
+          "desc": "Développez l’équilibre, la force et le contrôle du corps grâce aux amenés au sol, aux sorties et aux exercices de position, dans le respect de la sécurité et du fair-play."
         },
         "mma": {
-          "title": "Arts martiaux mixtes (MMA)"
+          "title": "Arts martiaux mixtes (MMA)",
+          "short": "Pieds-poings et lutte combinés.",
+          "desc": "Un programme complet qui associe pieds-poings, lutte et travail au sol. Les élèves acquièrent des compétences variées, une bonne condition et un mental solide dans un cadre maîtrisé."
         },
         "self-defense": {
-          "title": "Autodéfense"
+          "title": "Autodéfense",
+          "short": "Des techniques pratiques pour rester en sécurité.",
+          "desc": "Apprenez la vigilance, la désescalade et des techniques simples et efficaces pour vous protéger. Pour tous les âges et tous les niveaux, sans expérience préalable."
         }
       },
-      "short": "Karaté, kickboxing, lutte, MMA et autodéfense pratique pour tous les âges et tous les niveaux."
+      "short": "Karaté, kickboxing, lutte, MMA et autodéfense pratique pour tous les âges et tous les niveaux.",
+      "desc": "Nos programmes d’arts martiaux développent la discipline, la condition physique et la confiance en soi. Les élèves s’entraînent dans un cadre respectueux et sûr et progressent par niveaux clairs, du premier cours à la compétition.",
+      "details": {
+        "requirements": [
+          "À partir de 5 ans (groupes par âge et niveau)",
+          "Tenue de sport confortable ; kimono disponible à l’achat",
+          "Gourde",
+          "Aucune expérience requise"
+        ],
+        "program": [
+          "Échauffement et mobilité",
+          "Technique et exercices",
+          "Travail à deux et applications",
+          "Retour au calme et étirements"
+        ],
+        "times": [
+          "Enfants : lun. et mer., 16 h 30–17 h 30",
+          "Ados et adultes : mar. et jeu., 18 h 30–20 h",
+          "Tatami libre : sam., 10 h–11 h 30"
+        ],
+        "venue": "Salle d’entraînement principale d’IWIN Academy"
+      }
     },
     "fitness": {
       "title": "Forme physique et performance sportive",
       "activities": {
         "kids-youth": {
-          "title": "Fitness enfants et jeunes"
+          "title": "Fitness enfants et jeunes",
+          "short": "Des séances ludiques et actives pour jeunes sportifs.",
+          "desc": "Un entraînement basé sur le jeu qui développe la coordination, l’agilité et la force, et aide enfants et ados à aimer l’activité physique."
         },
         "adults": {
-          "title": "Fitness adultes"
+          "title": "Fitness adultes",
+          "short": "Force et conditionnement pour tous les niveaux.",
+          "desc": "Des séances en petits groupes associant force, cardio et mobilité. Les entraîneurs adaptent chaque séance à votre niveau et à vos objectifs."
         },
         "girls-women": {
-          "title": "Fitness filles et femmes"
+          "title": "Fitness filles et femmes",
+          "short": "Un espace bienveillant pour s’entraîner et progresser.",
+          "desc": "Des cours de fitness conçus pour les filles et les femmes, dans un cadre accueillant axé sur la force, la confiance et le bien-être."
         },
         "triathlon": {
-          "title": "Développement en triathlon"
+          "title": "Développement en triathlon",
+          "short": "Nager, pédaler et courir avec méthode.",
+          "desc": "Un entraînement structuré pour futurs triathlètes : technique, endurance et préparation aux courses, du premier format sprint aux distances plus longues."
         },
         "sport-specific": {
-          "title": "Préparation physique spécifique"
+          "title": "Préparation physique spécifique",
+          "short": "Préparez-vous aux exigences de votre sport.",
+          "desc": "Travail ciblé de vitesse, puissance, agilité et prévention des blessures pour les athlètes de football, basketball, sports de combat et plus encore."
         }
       },
-      "short": "Programmes de force, de conditionnement et de performance pour enfants, adultes, femmes et athlètes."
+      "short": "Programmes de force, de conditionnement et de performance pour enfants, adultes, femmes et athlètes.",
+      "desc": "Des premiers pas en fitness jusqu’à la performance en compétition, nos entraîneurs conçoivent des programmes progressifs qui développent force, endurance et habitudes saines pour la vie.",
+      "details": {
+        "requirements": [
+          "Tous niveaux bienvenus",
+          "Chaussures et tenue de sport",
+          "Gourde et serviette",
+          "Questionnaire de santé lors de la première visite"
+        ],
+        "program": [
+          "Échauffement dynamique",
+          "Bloc force et conditionnement",
+          "Travail technique ou cardio",
+          "Mobilité et récupération"
+        ],
+        "times": [
+          "Lun., mer. et ven., 18 h–19 h",
+          "Sam., 9 h–10 h"
+        ],
+        "venue": "Studio de fitness d’IWIN Academy"
+      }
     },
     "after-school": {
       "title": "Programmes périscolaires et école à la maison",
       "activities": {
         "martial-arts": {
-          "title": "Arts martiaux et autodéfense"
+          "title": "Arts martiaux et autodéfense",
+          "short": "Arts martiaux après l’école ou à la maison.",
+          "desc": "Des séances d’arts martiaux et d’autodéfense adaptées à l’âge, qui transforment l’énergie en discipline, respect et confiance."
         },
         "fitness": {
-          "title": "Programmes de fitness"
+          "title": "Programmes de fitness",
+          "short": "Jeux actifs et fitness pour enfants.",
+          "desc": "Circuits ludiques, jeux d’équipe et habiletés motrices pour garder les enfants actifs et en bonne santé après l’école."
         },
         "brain-games": {
-          "title": "Jeux de réflexion et habiletés mentales"
+          "title": "Jeux de réflexion et habiletés mentales",
+          "short": "Énigmes et stratégie pour esprits vifs.",
+          "desc": "Échecs, casse-tête logiques et jeux de mémoire qui développent la concentration, la pensée stratégique et la résolution de problèmes."
         }
       },
-      "short": "Des séances périscolaires et d’école à la maison structurées et actives qui développent le corps et l’esprit."
+      "short": "Des séances périscolaires et d’école à la maison structurées et actives qui développent le corps et l’esprit.",
+      "desc": "Des programmes sûrs, structurés et actifs pour les enfants d’âge scolaire et les familles qui font l’école à la maison, alliant mouvement, apprentissage et compétences sociales.",
+      "details": {
+        "requirements": [
+          "De 6 à 14 ans",
+          "Tenue de sport et chaussures d’intérieur",
+          "Goûter sain et gourde",
+          "Formulaire d’inscription signé par un parent ou tuteur"
+        ],
+        "program": [
+          "Accueil et goûter",
+          "Devoirs ou temps calme",
+          "Activité principale",
+          "Jeu collectif et départ"
+        ],
+        "times": [
+          "Lun.–ven., 15 h 30–17 h 30 (jours d’école)",
+          "École à la maison : mar. et jeu., 10 h–12 h"
+        ],
+        "venue": "IWIN Academy (navette possible sur demande)"
+      }
     },
     "outdoor": {
       "title": "Plein air et aventure",
       "activities": {
         "camping": {
-          "title": "Camping"
+          "title": "Camping",
+          "short": "Apprendre à vivre et s’épanouir en plein air.",
+          "desc": "Montez un campement, cuisinez dehors, faites un feu en toute sécurité et orientez-vous, sous la conduite d’encadrants expérimentés."
         },
         "fishing": {
-          "title": "Pêche"
+          "title": "Pêche",
+          "short": "Patience, technique et nature.",
+          "desc": "Apprenez le lancer, les nœuds, l’identification des poissons et la remise à l’eau responsable lors de sorties de pêche encadrées."
         },
         "hiking": {
-          "title": "Randonnée"
+          "title": "Randonnée",
+          "short": "Explorer les sentiers et gagner en endurance.",
+          "desc": "Des randonnées guidées pour apprendre l’orientation, la sécurité sur les sentiers et les premiers secours, tout en développant sa forme et l’amour de la nature."
         }
       },
-      "short": "Sorties camping, pêche et randonnée pour apprendre de vraies compétences de plein air et l’autonomie."
+      "short": "Sorties camping, pêche et randonnée pour apprendre de vraies compétences de plein air et l’autonomie.",
+      "desc": "Sortez et apprenez en pratiquant. Nos sorties encadrées enseignent des compétences concrètes de plein air, le respect de la nature et l’esprit d’équipe, en toute sécurité.",
+      "details": {
+        "requirements": [
+          "À partir de 8 ans (moins de 12 ans avec un parent)",
+          "Vêtements adaptés à la météo et chaussures solides",
+          "Sac à dos, eau et en-cas",
+          "Décharge de participation signée"
+        ],
+        "program": [
+          "Consignes de sécurité et vérification du matériel",
+          "Apprentissage des techniques",
+          "Activité encadrée sur le terrain",
+          "Bilan et nettoyage sans trace"
+        ],
+        "times": [
+          "Sorties week-end, une fois par mois (voir calendrier)",
+          "Sorties à la journée : samedi, 8 h–16 h"
+        ],
+        "venue": "Rendez-vous : IWIN Academy ; lieux selon la sortie"
+      }
     },
     "workshops": {
       "title": "Ateliers et expériences",
       "activities": {
         "public-speaking": {
-          "title": "Prise de parole et communication"
+          "title": "Prise de parole et communication",
+          "short": "S’exprimer avec clarté et assurance.",
+          "desc": "Apprenez à structurer vos idées, à utiliser votre voix et votre langage corporel, et à parler devant un groupe dans un cadre bienveillant."
         },
         "arts-crafts": {
-          "title": "Arts, dessin et bricolage"
+          "title": "Arts, dessin et bricolage",
+          "short": "Créer, imaginer et s’exprimer.",
+          "desc": "Des projets de dessin, de peinture et de bricolage qui développent la créativité, la motricité fine et l’expression artistique."
         },
         "teamwork-leadership": {
-          "title": "Travail d’équipe et leadership"
+          "title": "Travail d’équipe et leadership",
+          "short": "Diriger, collaborer et inspirer.",
+          "desc": "Des défis et activités de groupe pour apprendre la communication, la coopération, la prise de décision et le leadership."
         },
         "problem-solving": {
-          "title": "Jeux de réflexion et résolution de problèmes"
+          "title": "Jeux de réflexion et résolution de problèmes",
+          "short": "Penser de façon critique, résoudre avec créativité.",
+          "desc": "Casse-tête, jeux de stratégie et défis d’équipe qui renforcent la logique, la créativité et l’esprit critique."
         }
       },
-      "short": "Ateliers pratiques de prise de parole, d’arts, de leadership et de résolution de problèmes."
+      "short": "Ateliers pratiques de prise de parole, d’arts, de leadership et de résolution de problèmes.",
+      "desc": "Des ateliers et expériences courts et pratiques qui développent les compétences de vie, la créativité et la confiance des enfants, des ados et des adultes.",
+      "details": {
+        "requirements": [
+          "À partir de 8 ans ; séances pour adultes disponibles",
+          "Aucune expérience requise",
+          "Tout le matériel est fourni"
+        ],
+        "program": [
+          "Introduction et objectifs",
+          "Mise en pratique",
+          "Défi ou projet en groupe",
+          "Partage et retours"
+        ],
+        "times": [
+          "Samedi, 13 h–15 h",
+          "Stages pendant les vacances (voir calendrier)"
+        ],
+        "venue": "Salle d’ateliers d’IWIN Academy"
+      }
     }
   },
   "home": {
@@ -179,5 +319,22 @@
     "title": "Un problème est survenu",
     "text": "Votre formulaire n’a pas pu être envoyé. Vérifiez les champs et réessayez, ou contactez-nous directement par téléphone ou par e-mail.",
     "back": "Retour"
+  },
+  "act": {
+    "intro": "Découvrez nos cinq domaines de programmes. Chacun propose plusieurs activités adaptées à différents âges et niveaux.",
+    "explore": "En savoir plus",
+    "breadcrumb": "Fil d’Ariane",
+    "photos": "Photos",
+    "photo": "Photo",
+    "prev": "Photo précédente",
+    "next": "Photo suivante",
+    "about": "À propos de cette activité",
+    "requirements": "Prérequis",
+    "program": "Programme",
+    "times": "Horaires",
+    "venue": "Lieu",
+    "signup": "Inscription",
+    "signupText": "Remplissez le formulaire et nous vous contacterons pour confirmer votre place.",
+    "programs": "Activités de ce programme"
   }
 }

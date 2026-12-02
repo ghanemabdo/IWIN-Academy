@@ -1,0 +1,21 @@
+---
+pagination: { data: site.languages }
+permalink: "/{{ p.lang }}/activities/"
+titleKey: nav.activities
+---
+<h1>{{ "nav.activities" | t }}</h1>
+<p class="lead">{{ "act.intro" | t }}</p>
+<ul class="tiles">
+  {%- for c in activities %}
+  <li class="tile" style="--cat: var(--cat-{{ c.slug }})">
+    <a href="/{{ lang }}/activities/{{ c.slug }}/">
+      <h2>{{ "categories" | t(c.slug, "title") }}</h2>
+      <p>{{ "categories" | t(c.slug, "short") }}</p>
+      <ul class="chips">
+        {%- for a in c.activities %}<li>{{ "categories" | t(c.slug, "activities", a.slug, "title") }}</li>{% endfor %}
+      </ul>
+      <span class="tile__more">{{ "act.explore" | t }} →</span>
+    </a>
+  </li>
+  {%- endfor %}
+</ul>
