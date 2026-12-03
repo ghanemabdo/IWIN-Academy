@@ -1,3 +1,7 @@
 name = "iwin-academy"
-pages_build_output_dir = "./_site"
+main = "worker.js"
 compatibility_date = "2026-05-01"
+
+[assets]
+directory = "./_site"
+binding = "ASSETS"

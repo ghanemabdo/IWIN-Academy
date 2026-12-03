@@ -1,6 +1,6 @@
 # IWIN Academy website
 
-Static website for IWIN Academy in English, French and Arabic (Arabic is laid out right-to-left). It's built with [Eleventy](https://www.11ty.dev/) and hosted on Cloudflare Pages. One small Cloudflare function handles the contact and signup forms.
+Static website for IWIN Academy in English, French and Arabic (Arabic is laid out right-to-left). It's built with [Eleventy](https://www.11ty.dev/) and hosted on Cloudflare Workers (static assets). One small Worker script handles the contact and signup forms.
 
 ## Quick start
 
@@ -8,7 +8,7 @@ Static website for IWIN Academy in English, French and Arabic (Arabic is laid ou
 npm install
 npm start          # dev server with live reload → http://localhost:8080/en/
 npm run verify     # i18n key check + build + form tests + link check
-npm run preview    # build, then run the site *with* the form function (needs .dev.vars, see below)
+npm run preview    # build, then run the site *with* the form handler on http://localhost:8787 (needs .dev.vars, see below)
 ```
 
 ## Where things live
@@ -22,7 +22,7 @@ npm run preview    # build, then run the site *with* the form function (needs .d
 | Page layout (header, side menu, footer) | `src/_includes/base.njk`, `src/_includes/partials/` |
 | Pages | `src/pages/` (one template generates all 3 languages) |
 | Activity page template | `src/pages/activity.njk` (every activity page is built from it) |
-| Form handler | `functions/api/submit.js` |
+| Form handler + Worker entry | `worker.js` |
 | Logo, favicon, banner | `src/img/*.svg` |
 | Specs and milestones | `openspec/` |
 
@@ -58,17 +58,23 @@ Set these environment variables:
 
 For local testing, put them in `.dev.vars` (this file is git-ignored). The Turnstile test secret `1x0000000000000000000000000000000AA` always passes. Also replace `turnstileSiteKey` in `site.js` (currently Cloudflare's always-pass test key) with your real site key.
 
-## Deploy to Cloudflare Pages
+## Deploy to Cloudflare (Workers)
 
 1. Push this repo to GitHub.
-2. In Cloudflare, go to **Workers & Pages → Create → Pages → Connect to Git**, then select the repo.
+2. In Cloudflare, go to **Workers & Pages → Create application → From Git repository**, then select the repo.
+   - Project name: `iwin-academy` (must match `name` in `wrangler.toml`)
    - Build command: `npm run build`
-   - Output directory: `_site`
-3. Under **Settings → Variables and secrets**, add the four variables above for Production (and for Preview if you want forms to work on preview deploys).
+   - Deploy command: `npx wrangler deploy`
+   - Non-production branch deploy command: `npx wrangler versions upload`
+3. Under **Settings → Variables and secrets**, add the four variables above (use type *Secret* for the keys).
 4. Create a Turnstile widget for your domain under **Turnstile**. Put the site key in `site.js` and the secret in `TURNSTILE_SECRET`.
-5. Optional: attach a custom domain, then update `url` in `site.js`.
+5. Optional: attach a custom domain under **Settings → Domains & Routes**, then update `url` in `site.js`.
 
-Every push to `main` deploys to production, and other branches get preview URLs.
+Every push to `main` deploys to production; other branches upload a preview version with its own URL.
+
+From your machine instead: `npx wrangler login`, then `npm run build && npx wrangler deploy`.
+
+`wrangler.toml` serves `_site` as static assets; requests that match no file (i.e. `POST /api/submit`) go to `worker.js`. `_redirects` (`/` → `/en/`) is honoured by Workers static assets.
 
 ## Before launch: content to review
 

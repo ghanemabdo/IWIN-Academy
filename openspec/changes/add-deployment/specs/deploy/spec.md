@@ -1,11 +1,11 @@
 ## ADDED Requirements
 
 ### Requirement: Automated deployment
-Pushing to the main branch SHALL build and publish the site on Cloudflare Pages; other branches SHALL get preview deployments.
+Pushing to the main branch SHALL build and publish the site on Cloudflare Workers (static assets); other branches SHALL get preview versions.
 
 #### Scenario: Push to main
 - **WHEN** a commit is pushed to `main`
-- **THEN** Cloudflare Pages builds with `npm run build` and serves `_site` in production
+- **THEN** Cloudflare builds with `npm run build`, runs `npx wrangler deploy`, and serves `_site` in production
 
 ### Requirement: Secret handling
 API keys SHALL be stored only as Cloudflare environment variables, never in the repository.

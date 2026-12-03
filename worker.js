@@ -1,6 +1,6 @@
-// Cloudflare Pages Function: POST /api/submit
+// Cloudflare Worker: serves the built site (_site) as static assets; handles POST /api/submit.
 // Handles the contact form and activity signup forms, then redirects to a localized result page.
-// Env (Cloudflare dashboard → Settings → Variables): RESEND_API_KEY, TURNSTILE_SECRET, CONTACT_TO_EMAIL, MAIL_FROM
+// Env (Cloudflare dashboard → Settings → Variables and Secrets): RESEND_API_KEY, TURNSTILE_SECRET, CONTACT_TO_EMAIL, MAIL_FROM
 
 const LANGS = ["en", "fr", "ar"];
 const MAX = { name: 100, email: 200, phone: 40, message: 2000, activity: 150 };
@@ -58,3 +58,12 @@ export async function onRequestPost({ request, env }) {
 
   return done(sent);
 }
+
+// Static files are served before this runs; only unmatched requests (e.g. /api/submit) reach it.
+export default {
+  fetch(request, env) {
+    const { pathname } = new URL(request.url);
+    if (pathname === "/api/submit" && request.method === "POST") return onRequestPost({ request, env });
+    return env.ASSETS.fetch(request);
+  },
+};

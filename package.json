@@ -8,14 +8,14 @@
     "test": "node scripts/test-submit.js",
     "linkcheck": "linkinator en/ fr/ ar/ --server-root _site --recurse --skip \"^https?://(?!localhost)\"",
     "verify": "npm run build && npm test && npm run linkcheck",
-    "preview": "npm run build && wrangler pages dev"
+    "preview": "npm run build && wrangler dev"
   },
   "license": "ISC",
   "description": "IWIN Academy trilingual static website",
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",
     "linkinator": "^7.6.1",
-    "wrangler": "^3.107.3"
+    "wrangler": "^4.86.0"
   },
   "private": true,
   "type": "module"

@@ -1,6 +1,6 @@
-// Self-check for functions/api/submit.js with fetch mocked. Run: npm test
+// Self-check for worker.js with fetch mocked. Run: npm test
 import assert from "node:assert/strict";
-import { onRequestPost } from "../functions/api/submit.js";
+import { onRequestPost } from "../worker.js";
 
 const env = { RESEND_API_KEY: "k", TURNSTILE_SECRET: "s", CONTACT_TO_EMAIL: "to@x.com", MAIL_FROM: "from@x.com" };
 let sent, turnstileOk;
