@@ -7,7 +7,7 @@ Static, trilingual (English, French, Arabic) marketing site for IWIN Academy, pr
 - Eleventy (11ty) v3, Nunjucks templates
 - Plain CSS with custom properties (no preprocessors, no CSS framework)
 - Vanilla JS (< 50 lines): side-menu toggle, carousel buttons
-- Cloudflare Pages (hosting) + one Pages Function (`functions/api/submit.js`) for forms
+- Cloudflare Workers with static assets (hosting); `worker.js` serves `_site` and handles `POST /api/submit` for forms
 - Resend (email delivery), Cloudflare Turnstile (spam protection)
 
 ## Conventions
